@@ -4,6 +4,19 @@
 
 # Epics
 
+## Account Registration - Student/Parent and Tutor
+Students and Parents can register their account using email and password to access the website. They can also reset their password in case they forget their password. They can also login to edit their profile.
+* As a student/parent, I want to register an account using my email address and password I provide.
+* As a student/parent, I want to login to the website using my email and password.
+* As a student/parent, I want to reset my password through email in case I forget my password.
+* As a student/parent, I want to edit, create and store my account profile.
+
+Tutors can register their account by using their NYU email address and providing a password. They can reset their password through the email address. They can also edit their account profile. Notice they have to use a NYU email address to verify their identity as a student of NYU.
+* As a tutor, I want to register an account using my NYU email address and password I provide.
+* As a tutor, I want to login to the website using my email and password.
+* As a tutor, I want to reset my password through email in case I forget my password.
+* As a tutor, I want to edit, create and store my account profile.
+
 ## View Tutor Profile -Student/Parent
 Students/parents can view detailed tutor information in the tutor's profile page. It displays some basic information including name, zip code, education, subjects the tutor covers, charging policies, time schedule. It also provides other users’ feedback including ratings and reviews.
 * As a student/parent, I want to view tutors' profiles.
