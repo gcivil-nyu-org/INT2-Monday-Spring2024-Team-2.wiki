@@ -25,6 +25,10 @@ Students/parents can view detailed tutor information in the tutor's profile page
 Tutors can view detailed student information in the student's profile page when the tutor receives a class request from a student. It displays some basic information including name, grade, zip code, description, ect.
 * As a tutor, I want to view the student's profiles when I receive a class request.
 
+## Review & Rate the Tutor - Students/Parent
+Student/Parents can rate the tutor after having a session with the tutor. Student/Parent can also write a review of the tutor. If they do not specify the rate it will be automictically the best score. 
+* As a student/parent, I want to be able to leave a review and rate to tutor.
+
 ## Private messaging -Student/Parent&Tutor
 Students/parents and tutors can message each other to reach consensus about a class. The messages are private ones, only can be viewed by the tutor and the student/parent. A student/parent can send a message to ant tutor they are interested, and the tutor can apply to any student/parent who has sent a message to him/her.
 * As a student/parent, I want to send messages to a tutor I see on the webpage.
