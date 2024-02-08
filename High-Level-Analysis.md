@@ -33,3 +33,15 @@ Student/Parents can rate the tutor after having a session with the tutor. Studen
 Students/parents and tutors can message each other to reach consensus about a class. The messages are private ones, only can be viewed by the tutor and the student/parent. A student/parent can send a message to ant tutor they are interested, and the tutor can apply to any student/parent who has sent a message to him/her.
 * As a student/parent, I want to send messages to a tutor I see on the webpage.
 * As a tutor, I want to send messages to the student/parent who has sent messages to me.
+
+## View Sessions - Student/Parent and Tutor
+Students and Parents can view the sessions they have with tutors after logging in to their account. They can check the place and time of the session. They can also leave a review and rating to the tutor after the session is done. They can also cancel their session on their side 12 hours before the session starts.
+* As a student/parent, I want to view sessions with my account and check its time and position.
+* As a student/parent, I want to be able to cancel a session before it starts.
+* As a student/parent, I want to rate the tutor and leave a review after the session is end.
+
+Tutors can create and view the sessions with their account logged in. They can check the time and place of the session. They can also cancel the session 12 hours before it starts.
+* As a tutor, I want to create a session with my student with specific time and place.
+* As a tutor, I want to view the sessions I have created.
+* As a tutor, I want to cancel my sessions before it starts.
+
