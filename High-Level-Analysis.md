@@ -36,7 +36,7 @@ Students/parents and tutors can message each other to reach consensus about a cl
 
 ## View Sessions - Student/Parent and Tutor
 Students and Parents can view the sessions they have with tutors after logging in to their account. They can check the place and time of the session. They can also leave a review and rating to the tutor after the session is done. They can also cancel their session on their side 12 hours before the session starts.
-* As a student/parent, I want to view sessions with my account and check its time and position. _(session information includes Subject, Lesson Type, Location, Date, Time) _
+* As a student/parent, I want to view sessions with my account and check its time and position. _(session information includes Subject, Lesson Type, Location, Date, Time)_
 * As a student/parent, I want to be able to cancel a session before it starts. _(should we allow cancelling before the session starts?)_
 * As a student/parent, I want to rate the tutor and leave a review after the session is completed.
 
