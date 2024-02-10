@@ -17,7 +17,7 @@ Tutors can register their account by using their NYU email address and providing
 * As a tutor, I want to register an account using my NYU email address and password I provide.
 * As a tutor, I want to login to the website using my email and password.
 * As a tutor, I want to reset my password through email in case I forget my password.
-* As a tutor, I want to edit, create and save my account profile.** _(maybe move this under Profile?)_**
+* As a tutor, I want to edit, create and save my account profile. **_(maybe move this under Profile?)_**
 
 ## View Tutor Profile -Student/Parent
 Students/parents can view detailed tutor information in the tutor's profile page. It displays some basic information including name, zip code, education, subjects the tutor covers, charging policies, time schedule. It also provides other users’ feedback including ratings and reviews.
