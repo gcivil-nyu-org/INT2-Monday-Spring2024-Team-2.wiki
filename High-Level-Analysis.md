@@ -5,18 +5,19 @@
 # Epics
 
 ## Account Registration & Authentication - Student/Parent and Tutor 
-_(if it's the same for student/parent and tutor, maybe we can just combine them and say "for a typical user")_
+**_(if it's the same for student/parent and tutor, maybe we can just combine them and say "for a typical user")_**
+
 Students and Parents can register their account using email and password to access the website. They can also reset their password in case they forget their password. They can also login to edit their profile.
 * As a student/parent, I want to register an account using my email address and password I provide.
 * As a student/parent, I want to login to the website using my email and password.
 * As a student/parent, I want to reset my password through email in case I forget my password.
-* As a student/parent, I want to edit, create and save my account profile. _(should be under Profile?)_
+* As a student/parent, I want to edit, create and save my account profile. **_(should be under Profile?)_**
 
 Tutors can register their account by using their NYU email address and providing a password. They can reset their password through the email address. They can also edit their account profile. Notice they have to use a NYU email address to verify their identity as a student of NYU.
 * As a tutor, I want to register an account using my NYU email address and password I provide.
 * As a tutor, I want to login to the website using my email and password.
 * As a tutor, I want to reset my password through email in case I forget my password.
-* As a tutor, I want to edit, create and save my account profile. _(should be under Profile?)_
+* As a tutor, I want to edit, create and save my account profile.** _(should be under Profile?)_**
 
 ## View Tutor Profile -Student/Parent
 Students/parents can view detailed tutor information in the tutor's profile page. It displays some basic information including name, zip code, education, subjects the tutor covers, charging policies, time schedule. It also provides other users’ feedback including ratings and reviews.
@@ -37,16 +38,16 @@ Students/parents and tutors can message each other to reach consensus about a cl
 
 ## View Sessions - Student/Parent and Tutor
 Students and Parents can view the sessions they have with tutors after logging in to their account. They can check the place and time of the session. They can also leave a review and rating to the tutor after the session is done. They can also cancel their session on their side 12 hours before the session starts.
-* As a student/parent, I want to view sessions with my account and check its time and position. _(session information includes Subject, Lesson Type, Location, Date, Time)_
-* As a student/parent, I want to be able to cancel a session before it starts. _(should we allow cancelling before the session starts?)_
+* As a student/parent, I want to view sessions with my account and check its time and position. **_(session information includes Subject, Lesson Type, Location, Date, Time)_**
+* As a student/parent, I want to be able to cancel a session before it starts. **_(should we allow cancelling before the session starts?)_**
 * As a student/parent, I want to rate the tutor and leave a review after the session is completed.
 
 Tutors can create and view the sessions with their account logged in. They can check the time and place of the session. They can also cancel the session 12 hours before it starts.
-* As a tutor, I want to create a session with my student with specific time and place. _(the tutor can't create a session, student/parent requests a session, tutor accept/decline)_
-* As a tutor, I want to view the sessions I have created. _(same as above)_
-* As a tutor, I want to cancel my sessions before it starts. _(should we allow tutor canceling?)_
+* As a tutor, I want to create a session with my student with specific time and place. **_(the tutor can't create a session, student/parent requests a session, tutor accept/decline)_**
+* As a tutor, I want to view the sessions I have created. **_(same as above)_**
+* As a tutor, I want to cancel my sessions before it starts. **_(should we allow tutor canceling?)_**
 
-## Edit Profile -Student/Parent&Tutor _(maybe we can combine this with view profile?)_
+## Edit Profile -Student/Parent&Tutor **_(maybe we can combine this with view profile?)_**
 Upon registering, students/parents and tutors are prompted to fill out their profiles with essential information such as grade, age, interested subjects, a brief introduction, and preferred class format. This initial step facilitates a mutual understanding between students/parents and tutors before deciding to engage with each other for classes. The system allows for profile updates at any time, ensuring that all users can maintain accurate and current information to support informed decision-making and effective educational connections.
 * As a student/parent, I want to show my basic information to tutors, see tutors' profile before selection, and edit my own profile as needed.
 * As a tutor, I want to show my information to attract students, check students' profile before accepting the request, and edit my own profile as needed.
