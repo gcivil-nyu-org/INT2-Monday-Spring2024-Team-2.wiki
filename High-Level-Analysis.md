@@ -19,20 +19,20 @@ Tutors can register their account by using their NYU email address and providing
 
 ## View Tutor Profile -Student/Parent
 Students/parents can view detailed tutor information in the tutor's profile page. It displays some basic information including name, zip code, education, subjects the tutor covers, charging policies, time schedule. It also provides other users’ feedback including ratings and reviews.
-* As a student/parent, I want to view tutors' profiles in order to pick the tutor that fits my needs.
+* As a student/parent, I want to explore tutor profiles to identify the ideal match for my educational requirements.
 
 ## View Student Profile -Tutor
 Tutors can view detailed student information in the student's profile page when the tutor receives a class request from a student. It displays some basic information including name, grade, zip code, description, etc.
-* As a tutor, I want to view the student's profiles when I receive a tutoring request.
+* As a tutor, I want to view the student's profiles so I can better understand the student's needs.
 
 ## Review & Rate the Tutor - Students/Parent
 Student/Parents can rate the tutor after having a session with the tutor. Student/Parent can also write a review of the tutor. If they do not specify the rate it will be automatically the best score. 
-* As a student/parent, I want to be able to leave a review and rate the tutor.
+* As a student/parent, I want to be able to submit a review and assign rating to the tutor. 
 
 ## Private messaging -Student/Parent&Tutor
 Students/parents and tutors can message each other to reach consensus about a class. The messages are private ones, only can be viewed by the tutor and the student/parent. A student/parent can send a message to ant tutor they are interested, and the tutor can apply to any student/parent who has sent a message to him/her.
 * As a student/parent, I want to send messages to a tutor that I have already scheduled a session with. 
-* As a tutor, I want to send messages to the student/parent who has sent messages to me.
+* As a tutor, I want to reply to messages that students/parents have sent to me. 
 
 ## View Sessions - Student/Parent and Tutor
 Students and Parents can view the sessions they have with tutors after logging in to their account. They can check the place and time of the session. They can also leave a review and rating to the tutor after the session is done. They can also cancel their session on their side 12 hours before the session starts.
@@ -45,7 +45,7 @@ Tutors can create and view the sessions with their account logged in. They can c
 * As a tutor, I want to view the sessions I have created. _(same as above)_
 * As a tutor, I want to cancel my sessions before it starts. _(should we allow tutor canceling?)_
 
-## Edit Profile -Student/Parent&Tutor
+## Edit Profile -Student/Parent&Tutor _(maybe we can combine this with view profile?)_
 Upon registering, students/parents and tutors are prompted to fill out their profiles with essential information such as grade, age, interested subjects, a brief introduction, and preferred class format. This initial step facilitates a mutual understanding between students/parents and tutors before deciding to engage with each other for classes. The system allows for profile updates at any time, ensuring that all users can maintain accurate and current information to support informed decision-making and effective educational connections.
 * As a student/parent, I want to show my basic information to tutors, see tutors' profile before selection, and edit my own profile as needed.
 * As a tutor, I want to show my information to attract students, check students' profile before accepting the request, and edit my own profile as needed.
