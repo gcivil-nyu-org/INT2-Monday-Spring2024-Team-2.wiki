@@ -4,7 +4,8 @@
 
 # Epics
 
-## Account Registration & Authentication - Student/Parent and Tutor
+## Account Registration & Authentication - Student/Parent and Tutor 
+_(if it's the same for student/parent and tutor, maybe we can just combine them and say "for a typical user")_
 Students and Parents can register their account using email and password to access the website. They can also reset their password in case they forget their password. They can also login to edit their profile.
 * As a student/parent, I want to register an account using my email address and password I provide.
 * As a student/parent, I want to login to the website using my email and password.
