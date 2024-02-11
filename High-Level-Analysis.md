@@ -5,19 +5,18 @@
 # Epics
 
 ## Account Registration & Authentication - Student/Parent and Tutor 
-**_(if it's the same for student/parent and tutor, maybe we can just combine them and say "for a user"?)_**
 
 Students and Parents can register their account using email and password to access the website. They can also reset their password in case they forget their password. They can also login to edit their profile.
 * As a student/parent, I want to register an account using my email address and password I provide.
 * As a student/parent, I want to login to the website using my email and password.
 * As a student/parent, I want to reset my password through email in case I forget my password.
-* As a student/parent, I want to create my account profile. **_(maybe move this under Profile?)_**
+* As a student/parent, I want to create my account profile.
 
 Tutors can register their account by using their NYU email address and providing a password. They can reset their password through the email address. They can also edit their account profile. Notice they have to use a NYU email address to verify their identity as a student of NYU.
 * As a tutor, I want to register an account using my NYU email address and password I provide.
 * As a tutor, I want to login to the website using my email and password.
 * As a tutor, I want to reset my password through email in case I forget my password.
-* As a tutor, I want to create my account profile. **_(maybe move this under Profile?)_**
+* As a tutor, I want to create my account profile. 
 
 ## View Tutor Profile -Student/Parent
 Students/parents can view detailed tutor information in the tutor's profile page. It displays some basic information including name, zip code, education, subjects the tutor covers, charging policies, time schedule. It also provides other users’ feedback including ratings and reviews.
@@ -46,13 +45,13 @@ Students/parents and tutors can message each other to reach consensus about a cl
 
 ## View Sessions - Student/Parent and Tutor
 Students and Parents can view the sessions they have with tutors after logging in to their account. They can check the place and time of the session. They can also leave a review and rating to the tutor after the session is done. They can also cancel their session on their side 12 hours before the session starts.
-* As a student/parent, I want to view sessions with my account and check session information. **_(session information includes Subject, Lesson Type, Location, Date, Time)_**
-* As a student/parent, I want to be able to cancel a session 12 hours before it starts. **_(should we allow cancelling before the session starts?)_**
+* As a student/parent, I want to view sessions with my account and check session information.
+* As a student/parent, I want to be able to cancel a session 12 hours before it starts.
 * As a student/parent, I want to rate the tutor and leave a review after the session is completed.
 
 Tutors can create and view the sessions with their account logged in. They can check the time and place of the session. They can also cancel the session 12 hours before it starts.
-* As a tutor, I want to view the sessions I have created and check the session information. **_(same as above)_**
-* As a tutor, I want to cancel my sessions 12 hours before it starts. **_(should we allow tutor canceling?)_**
+* As a tutor, I want to view the sessions I have created and check the session information.
+* As a tutor, I want to cancel my sessions 12 hours before it starts. 
 
 ## Schedule tutoring session -Student/Parent and Tutor
 Students/parents have the capability to initiate tutoring session requests to tutors they find suitable. Within these requests, they must provide basic yet crucial details such as the subject, desired date and time, preferred format of the session, and a brief outline of their expectations. On the other side, tutors receive these requests and have the authority to sift through them, making informed decisions to either accept or decline based on their availability, expertise, and alignment with the student's needs. This process ensures a structured and efficient way to arrange tutoring sessions that meet both parties' requirements and expectations.
