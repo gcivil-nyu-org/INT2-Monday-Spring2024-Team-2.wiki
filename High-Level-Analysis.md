@@ -54,7 +54,7 @@ Tutors can create and view the sessions with their account logged in. They can c
 
 ## Schedule tutoring session -Student/Parent and Tutor
 Students/parents have the capability to initiate tutoring session requests to tutors they find suitable. Within these requests, they must provide basic yet crucial details such as the subject, desired date and time, preferred format of the session, and a brief outline of their expectations. On the other side, tutors receive these requests and have the authority to sift through them, making informed decisions to either accept or decline based on their availability, expertise, and alignment with the student's needs. This process ensures a structured and efficient way to arrange tutoring sessions that meet both parties' requirements and expectations.
-* As a student/parent, I want to send the tutoring session request to tutors I consider suitable.
+* As a student/parent, I want to send the tutoring session request to tutors I consider suitable with detailed information, like subject, time, location etc.
 * As a tutor, I want to be able to manage the requests from student/parent.
 
 ## Search & filter -Student/Parent
