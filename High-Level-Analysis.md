@@ -49,7 +49,6 @@ Students and Parents can view the sessions they have with tutors after logging i
 * As a student/parent, I want to rate the tutor and leave a review after the session is completed.
 
 Tutors can create and view the sessions with their account logged in. They can check the time and place of the session. They can also cancel the session 12 hours before it starts.
-* As a tutor, I want to create a session with my student with specific time and place. **_(the tutor can't create a session, student/parent requests a session, tutor accept/decline)_**
 * As a tutor, I want to view the sessions I have created and check the session information. **_(same as above)_**
 * As a tutor, I want to cancel my sessions 12 hours before it starts. **_(should we allow tutor canceling?)_**
 
