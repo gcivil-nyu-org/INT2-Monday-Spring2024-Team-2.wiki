@@ -28,14 +28,6 @@ Tutors can register their account by using their NYU email address and providing
 * As a tutor, I want to reset my password through email in case I forget my password.
 * As a tutor, I want to create my account profile. 
 
-## View Tutor Profile -Student/Parent
-Students/parents can view detailed tutor information in the tutor's profile page. It displays some basic information including name, zip code, education, subjects the tutor covers, charging policies, time schedule. It also provides other users’ feedback including ratings and reviews.
-* As a student/parent, I want to explore tutor profiles to identify the ideal match for my educational requirements.
-
-## View Student Profile -Tutor
-Tutors can view detailed student information in the student's profile page when the tutor receives a class request from a student. It displays some basic information including name, grade, zip code, description, etc.
-* As a tutor, I want to view the student's profiles so I can better understand the student's needs.
-
 ## View & Edit Profile -Student/Parent and Tutor 
 Upon registering, students/parents and tutors are prompted to fill out their profiles with essential information such as grade, age, interested subjects, a brief introduction, and preferred class format. This initial step facilitates a mutual understanding between students/parents and tutors before deciding to engage with each other for classes. The system allows for profile updates at any time, ensuring that all users can maintain accurate and current information to support informed decision-making and effective educational connections.
 * As a student/parent, I want to show my basic information to tutors, see tutors' profile before selection, and edit my own profile as needed.
@@ -53,14 +45,14 @@ Students/parents and tutors can message each other to reach consensus about a cl
 * As a tutor, I want to reply to messages that students/parents have sent to me. 
 
 ## View Sessions - Student/Parent and Tutor
-Students and Parents can view the sessions they have with tutors after logging in to their account. They can check the place and time of the session. They can also leave a review and rating to the tutor after the session is done. They can also cancel their session on their side 12 hours before the session starts.
+Students and Parents can view the sessions they have with tutors after logging in to their account. They can check the place and time of the session. They can also leave a review and rating to the tutor after the session is done. They can also cancel their session on their side 24 hours before the session starts.
 * As a student/parent, I want to view sessions with my account and check session information.
-* As a student/parent, I want to be able to cancel a session 12 hours before it starts.
+* As a student/parent, I want to be able to cancel a session 24 hours before it starts.
 * As a student/parent, I want to rate the tutor and leave a review after the session is completed.
 
-Tutors can create and view the sessions with their account logged in. They can check the time and place of the session. They can also cancel the session 12 hours before it starts.
+Tutors can create and view the sessions with their account logged in. They can check the time and place of the session. They can also cancel the session 24 hours before it starts.
 * As a tutor, I want to view the sessions I have created and check the session information.
-* As a tutor, I want to cancel my sessions 12 hours before it starts. 
+* As a tutor, I want to cancel my sessions 24 hours before it starts. 
 
 ## Schedule tutoring session -Student/Parent and Tutor
 Students/parents have the capability to initiate tutoring session requests to tutors they find suitable. Within these requests, they must provide basic yet crucial details such as the subject, desired date and time, preferred format of the session, and a brief outline of their expectations. On the other side, tutors receive these requests and have the authority to sift through them, making informed decisions to either accept or decline based on their availability, expertise, and alignment with the student's needs. This process ensures a structured and efficient way to arrange tutoring sessions that meet both parties' requirements and expectations.
@@ -69,8 +61,8 @@ Students/parents have the capability to initiate tutoring session requests to tu
 
 ## Search & filter -Student/Parent
 Students/parents are able to search and filter tutors based on their requirement. We will use the information provided in tutors' profile to match the most suitable options to students/parents. The filters include but not limit to subject, level, class format, location (for in-person sessions), and salary range. 
-* As a student/parent, I want to quickly search for tutors by academic requirements, such as subject, grade level, etc.
-* As a student/parent, I want to filter tutors by session preference, like location and class format (online/ in person).
-* As a student/parent, I want to filter tutor by budget (hourly rate).
+* As a student/parent, I want to quickly search for tutors based on academic requirements, such as subject and grade level.
+* As a student/parent, I want to filter tutors based on session preferences, such as location and class format (online/ in person).
+* As a student/parent, I want to filter tutors based on my budget by specifying an hourly rate range.
 
 
