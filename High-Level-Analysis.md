@@ -1,4 +1,5 @@
 # High-Level Context Diagram
+![Blank diagram (1)](https://github.com/gcivil-nyu-org/INT2-Monday-Spring2024-Team-2/assets/61347723/e4cbd9b7-d7f2-4280-b260-27616e1795db)
 
 # User Personas
 
