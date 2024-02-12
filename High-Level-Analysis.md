@@ -2,6 +2,15 @@
 ![Blank diagram (1)](https://github.com/gcivil-nyu-org/INT2-Monday-Spring2024-Team-2/assets/61347723/e4cbd9b7-d7f2-4280-b260-27616e1795db)
 
 # User Personas
+### The Student/The Parent
+* Goals: To find an affordable, qualified tutor who can offer personalized, weekly online tutoring sessions to help understand concepts better and assist with homework.
+* Needs and Behaviors: Students need an easy-to-use platform where they can quickly find a tutor who matches specific requirements for subject expertise, availability, and teaching style. They value the ability to read reviews and ratings to ensure the tutor's quality and reliability.
+* How TutorNYU Helps: TutorNYU allows student to search for NYU students specializing in computer science, filter based on availability and budget, and read reviews from other students. Students can easily schedule and reschedule sessions as needed and communicate with tutor through the platform.
+
+### Persona 2: The Tutor
+* Goals: To connect with students needing help in academics, share their knowledge, and earn some income while studying.
+* Needs and Behaviors: Tutors need a platform that allows them to easily set up a tutor profile, list their expertise, availability, and rates, and manage tutoring schedules. They value the ability to receive and manage tutoring requests efficiently.
+* How TutorNYU Helps: TutorNYU provides tutors with a platform to create a detailed profile, showcase their qualifications, and connect with students. They can accept, decline, or reschedule tutoring requests and communicate with their students through the app, making the tutoring process seamless
 
 # Epics
 
