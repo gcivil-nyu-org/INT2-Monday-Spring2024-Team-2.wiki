@@ -60,5 +60,8 @@ Students/parents have the capability to initiate tutoring session requests to tu
 ## Search & filter -Student/Parent
 Students/parents are able to search and filter tutors based on their requirement. We will use the information provided in tutors' profile to match the most suitable options to students/parents. The filters include but not limit to subject, level, class format, location (for in-person sessions), and salary range. 
 * As a student/parent, I want to quickly and efficiently filter tutors based on my specific requirements such as subject, level, class format, location, and salary range.
+* As a student/parent, I want to quickly search for tutors by academic requirements, such as subject, grade level, etc.
+* As a student/parent, I want to filter tutors by session preference, like location and class format (online/ in person).
+* As a student/parent, I want to filter tutor by budget (hourly rate).
 
 
