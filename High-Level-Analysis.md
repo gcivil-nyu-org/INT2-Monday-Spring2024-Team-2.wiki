@@ -20,13 +20,13 @@ Students and Parents can register their account using email and password to acce
 * As a student/parent, I want to register an account using my email address and password I provide.
 * As a student/parent, I want to login to the website using my email and password.
 * As a student/parent, I want to reset my password through email in case I forget my password.
-* As a student/parent, I want to create my account profile.
+* As a student/parent, I want to create my account profile with my basic information such as name, school and grade level.
 
 Tutors can register their account by using their NYU email address and providing a password. They can reset their password through the email address. They can also edit their account profile. Notice they have to use a NYU email address to verify their identity as a student of NYU.
 * As a tutor, I want to register an account using my NYU email address and password I provide.
 * As a tutor, I want to login to the website using my email and password.
 * As a tutor, I want to reset my password through email in case I forget my password.
-* As a tutor, I want to create my account profile. 
+* As a tutor, I want to create my account profile by providing my essential information including my biography, educational background, expertise in subjects, availability, etc. 
 
 ## View & Edit Profile -Student/Parent and Tutor 
 Upon registering, students/parents and tutors are prompted to fill out their profiles with essential information such as grade, age, interested subjects, a brief introduction, and preferred class format. This initial step facilitates a mutual understanding between students/parents and tutors before deciding to engage with each other for classes. The system allows for profile updates at any time, ensuring that all users can maintain accurate and current information to support informed decision-making and effective educational connections.
