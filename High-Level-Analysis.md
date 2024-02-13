@@ -42,7 +42,7 @@ Student/Parents can rate the tutor after having a session with the tutor. Studen
 ## Private messaging -Student/Parent and Tutor
 Students/parents and tutors can message each other to reach consensus about a class. The messages are private ones, only can be viewed by the tutor and the student/parent. A student/parent can send a message to ant tutor they are interested, and the tutor can apply to any student/parent who has sent a message to him/her.
 * As a student/parent, I want to send messages to a tutor that I have already scheduled a session with. 
-* As a tutor, I want to reply to messages that students/parents have sent to me. 
+* As a tutor, I want to be able to communicate with students/parents to discuss session details, address questions, and provide additional information if needed.
 
 ## View Sessions - Student/Parent and Tutor
 Students and Parents can view the sessions they have with tutors after logging in to their account. They can check the place and time of the session. They can also leave a review and rating to the tutor after the session is done. They can also cancel their session on their side 24 hours before the session starts.
@@ -56,8 +56,14 @@ Tutors can create and view the sessions with their account logged in. They can c
 
 ## Schedule tutoring session -Student/Parent and Tutor
 Students/parents have the capability to initiate tutoring session requests to tutors they find suitable. Within these requests, they must provide basic yet crucial details such as the subject, desired date and time, preferred format of the session, and a brief outline of their expectations. On the other side, tutors receive these requests and have the authority to sift through them, making informed decisions to either accept or decline based on their availability, expertise, and alignment with the student's needs. This process ensures a structured and efficient way to arrange tutoring sessions that meet both parties' requirements and expectations.
-* As a student/parent, I want to send the tutoring session request to tutors I consider suitable with detailed information, like subject, time, location etc.
-* As a tutor, I want to be able to manage the requests from student/parent.
+* As a student/parent, I want to send the tutoring session request to a selected tutor, specifying the subject, preferred time, and location.
+* As a student/parent, I want to view the requests that I have sent and monitor their status. 
+* As a student/parent, I want to receive notifications confirming or declining my tutoring session request from the selected tutor.
+
+* As a tutor, I want the ability to set and update my availability for tutoring sessions.
+* As a tutor, I want to receive tutoring session requests from students/parents, including details like subject, preferred time, and location.
+* As a tutor, I want the option to accept or decline tutoring session requests based on my availability and expertise.
+
 
 ## Search & filter -Student/Parent
 Students/parents are able to search and filter tutors based on their requirement. We will use the information provided in tutors' profile to match the most suitable options to students/parents. The filters include but not limit to subject, level, class format, location (for in-person sessions), and salary range. 
