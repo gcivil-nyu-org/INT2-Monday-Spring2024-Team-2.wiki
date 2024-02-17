@@ -67,6 +67,7 @@ On the other side, tutors receive these requests and have the authority to sift 
 * As a tutor, I want to receive tutoring session requests from students/parents, including details like subject, preferred date and time, session format, and any additional expectations.
 * As a tutor, I want to review the details of each tutoring session request, considering factors like my availability, expertise, and alignment with the student's needs.
 * As a tutor, I want the option to accept or decline tutoring session requests based on my availability and expertise.
+* (MLP) As a tutor, I want to receive notifications when I receive a tutoring session request from a student/parent. 
 
 
 ## Search & filter -Student/Parent
