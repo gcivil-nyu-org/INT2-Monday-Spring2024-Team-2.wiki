@@ -75,5 +75,8 @@ Students/parents are able to search and filter tutors based on their requirement
 * As a student/parent, I want to quickly search for tutors based on academic requirements, such as subject and grade level.
 * As a student/parent, I want to filter tutors based on session preferences, such as location and class format (online/ in person).
 * As a student/parent, I want to filter tutors based on my budget by specifying an hourly rate range.
+* As a student/parent, I want to filter tutors based on their ratings. 
+* As a student/parent, I want to search a specific tutor based on his/her name.
+* (MLP) As a student/parents, I want to be able to see my search history. 
 
 
