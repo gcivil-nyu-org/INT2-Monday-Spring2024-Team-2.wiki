@@ -41,7 +41,7 @@ Upon registering, students/parents and tutors are prompted to fill out their pro
 * As a student/parent, I want to explore tutor profiles to identify the ideal match for my educational requirements.
 * As a tutor, I want to show my information to attract students including my bio, educational background, expertise, etc. 
 * As a tutor, I want to be able to and edit my own profile information as needed.
-* As a student/parent, I want to be able to upload a profile picture. 
+* As a tutor, I want to be able to upload a profile picture. 
 * As a tutor, I want to view the student's profiles so I can better understand the student's needs.
 
 ## Review & Rate the Tutor - Student/Parent
