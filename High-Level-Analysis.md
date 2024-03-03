@@ -35,9 +35,13 @@ Tutors can register their account by using their NYU email address and providing
 
 ## View & Edit Profile -Student/Parent and Tutor 
 Upon registering, students/parents and tutors are prompted to fill out their profiles with essential information such as grade, age, interested subjects, a brief introduction, and preferred class format. This initial step facilitates a mutual understanding between students/parents and tutors before deciding to engage with each other for classes. The system allows for profile updates at any time, ensuring that all users can maintain accurate and current information to support informed decision-making and effective educational connections.
-* As a student/parent, I want to show my basic information to tutors, see tutors' profile before selection, and edit my own profile as needed.
+* As a student/parent, I want to show my basic information to tutors including my school, grade level, preferred study mode and so on.
+* As a student/parent, I want to be able to edit my profile information as needed.
+* As a student/parent, I want to be able to upload a profile picture. 
 * As a student/parent, I want to explore tutor profiles to identify the ideal match for my educational requirements.
-* As a tutor, I want to show my information to attract students, check students' profile before accepting the request, and edit my own profile as needed.
+* As a tutor, I want to show my information to attract students including my bio, educational background, expertise, etc. 
+* As a tutor, I want to be able to and edit my own profile information as needed.
+* As a student/parent, I want to be able to upload a profile picture. 
 * As a tutor, I want to view the student's profiles so I can better understand the student's needs.
 
 ## Review & Rate the Tutor - Student/Parent
