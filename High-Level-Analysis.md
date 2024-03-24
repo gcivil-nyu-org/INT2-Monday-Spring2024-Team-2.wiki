@@ -47,6 +47,8 @@ Upon registering, students/parents and tutors are prompted to fill out their pro
 ## Review & Rate the Tutor - Student/Parent
 Student/Parents can rate the tutor after having a session with the tutor. Student/Parent can also write a review of the tutor. If they do not specify the rate it will be automatically the best score. 
 * As a student/parent, I want to be able to submit a review and assign rating to the tutor. 
+* As a tutor, I want to be able to view reviews and rating I received from students.
+* As a student/parent, I want to be able to view tutors' reviews and ratings on their profile page when I choose tutors. 
 
 ## Private messaging -Student/Parent and Tutor
 Students/parents and tutors can message each other to reach consensus about a class. The messages are private ones, only can be viewed by the tutor and the student/parent. A student/parent can send a message to ant tutor they are interested, and the tutor can apply to any student/parent who has sent a message to him/her.
@@ -68,6 +70,7 @@ Students/parents have the capability to initiate tutoring session requests to tu
 * As a student/parent, I want to initiate a tutoring session request to a selected tutor, specifying the subject, preferred date and time, preferred session format (e.g., in-person or online), and include a brief outline of expectations.
 * As a student/parent, I want to view a list of tutoring session requests that I have sent, along with their current status (accepted or declined).
 * As a student/parent, I want to be able to cancel my session requests.
+* As a student/parent, I want to be able to add attachments with my session requests so the tutor can understand my needs better.
 * (MLP) As a student/parent, I want to receive notifications when my request get accepted or declined by the tutor. 
 
 
@@ -76,6 +79,7 @@ On the other side, tutors receive these requests and have the authority to sift 
 * As a tutor, I want to receive tutoring session requests from students/parents, including details like subject, preferred date and time, session format, and any additional expectations.
 * As a tutor, I want to review the details of each tutoring session request, considering factors like my availability, expertise, and alignment with the student's needs.
 * As a tutor, I want the option to accept or decline tutoring session requests based on my availability and expertise.
+* As a tutor, I want to be able to download the files that students attached in their request. 
 * (MLP) As a tutor, I want to receive notifications when I receive a tutoring session request from a student/parent. 
 
 
@@ -85,7 +89,10 @@ Students/parents are able to search and filter tutors based on their requirement
 * As a student/parent, I want to filter tutors based on session preferences, such as location and class format (online/ in person).
 * As a student/parent, I want to filter tutors based on my budget by specifying an hourly rate range.
 * As a student/parent, I want to filter tutors based on their ratings. 
-* As a student/parent, I want to search a specific tutor based on his/her name.
+* As a student/parent, I want to sort tutors by their ratings (from highest to lowest).
+* As a student/parent, I want to sort tutors by their hourly rate (from highest to lowest and vice versa). 
+* As a student/parent, I want to be able to save tutors that I like by clicking the like button.
+* As a student/parent, I want to be able to view a list of tutors that I saved. 
 * (MLP) As a student/parents, I want to be able to see my search history. 
 
 
